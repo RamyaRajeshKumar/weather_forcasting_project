@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="bg-media">
+    <div class="cloud"></div>
+    <div class="cloud c2"></div>
+    <div class="cloud c3"></div>
+  </div>
+  <div class="container">
+    <h1>Weather Forecasting</h1>
+    <div class="search-section" style="margin-bottom: 32px;">
+      <div class="search-row">
+        <input type="text" id="locationInput" placeholder="Enter country or city">
+        <button id="searchBtn">
+          <img src="https://img.icons8.com/ios-filled/24/search--v1.png" alt="Search" style="vertical-align:middle; margin-right:4px; width:20px; height:20px;" />
+          Search
+        </button>
+      </div>
+      <div id="suggestions"></div>
+    </div>
+    <div class="weather-result" id="weatherResult">
+      <!-- Weather details will appear here -->
+    </div>
+  </div>
+  <script src="jscript.js"></script>
+</body>
+</html>
